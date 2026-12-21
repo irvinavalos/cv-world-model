@@ -1,0 +1,35 @@
+BasedOnStyle:  LLVM
+Language:        Cpp
+Standard:        Latest
+
+# Indentation
+UseTab:          ForIndentation
+IndentWidth:     4
+TabWidth:        4
+AccessModifierOffset: -4
+NamespaceIndentation: All
+
+# Grow vertically: no one-liners
+AllowShortBlocksOnASingleLine: Never
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: Empty
+AllowShortLambdasOnASingleLine: Empty
+AllowShortEnumsOnASingleLine: false
+
+# Macros
+AlignEscapedNewlines: Left
+
+# Everything else from the original
+AllowAllParametersOfDeclarationOnNextLine: false
+KeepEmptyLinesAtTheStartOfBlocks: false
+PenaltyReturnTypeOnItsOwnLine: 1
+PointerAlignment: Left
+SortIncludes: CaseSensitive
+IncludeBlocks: Regroup
+IncludeCategories:
+  - Regex: '^"'      # your own headers: "Board.h"
+    Priority: 1
+  - Regex: '^<'      # standard/system: <print>
+    Priority: 2
